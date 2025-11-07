@@ -27,3 +27,4 @@ MongoDB Atlas connection string.
 2. Clone the Repository
 git clone [https://github.com/231fa04g93/Expense-Tracker.git](https://github.com/231fa04g93/Expense-Tracker.git)
 cd Expense-Tracker
+# Expensive-tracker
